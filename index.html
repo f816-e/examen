@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<!-- 
+    ============================================
+    Proyecto: Página Web - Paletería DulceFrío
+    Autor: Edgar Felipe Cabañas Gutiérrez
+    Versión: 2.0
+    Fecha de creación: 02 / 12 / 2025
+    ============================================
+-->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- META IMPORTANTES -->
+    <meta name="description" content="Paletería artesanal con sabores frescos, paletas de agua, de leche,
+        helados y especialidades hechas con ingredientes naturales.">
+    <meta name="keywords" content="paletería, paletas, helados, paletas artesanales, postres, sabores, 
+        fresa, mango, oreo, nieves, dulcería, antojitos fríos">
+    <meta name="author" content="Edgar Felipe Cabañas Gutiérrez">
+
+    <title>Paletería Dulce Frío</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <!-- NAV -->
+    <header>
+        <nav>
+            <h1 class="logo">DulceFrío</h1>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#menu">Menú</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- INICIO -->
+    <section id="inicio" class="section home">
+        <div class="content">
+            <h2>Paletas artesanales con sabor a felicidad</h2>
+            <p>Hechas con frutas naturales, colores suaves y mucho amor.</p>
+            <a href="#menu" class="btn">Ver Menú</a>
+        </div>
+    </section>
+
+    <!-- MENÚ -->
+    <section id="menu" class="section menu">
+        <h2>Menú de Sabores</h2>
+
+        <div class="menu-grid">
+
+            <div class="item">
+                <img src="./img/fresa.jpg" alt="Paleta de fresa">
+                <h3>Fresa</h3>
+                <p>Paleta de agua con trozos naturales.</p>
+            </div>
+
+            <div class="item">
+                <img src="./img/mango.jpg" alt="Paleta de mango">
+                <h3>Mango</h3>
+                <p>Dulce, refrescante y tropical.</p>
+            </div>
+
+            <div class="item">
+                <img src="./img/oreo.jpg" alt="Paleta Oreo">
+                <h3>Oreo</h3>                                                             
+                <p>Paleta cremosa con galleta.</p>
+            </div>
+
+            <div class="item">
+                <img src="./img/nuez.jpeg" alt="Paleta de nuez">
+                <h3>Nuez</h3>
+                <p>Cremosa y artesanal.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- NOSOTROS -->
+    <section id="nosotros" class="section about">
+        <div class="box">
+                <h2>Sobre Nosotros</h2>
+            <p>
+                Somos una paletería familiar que desde hace años prepara paletas artesanales 
+                con recetas tradicionales. Nos enfocamos en sabores frescos, ingredientes naturales 
+                y un ambiente dulce que te hace sentir como en casa.
+            </p>
+        </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="section contact">
+        <div class="box">
+            <h2>Haz tu pedido</h2>
+            <form class="form">
+                <input type="text" placeholder="Tu nombre" required>
+                <input type="tel" placeholder="Teléfono" maxlength="10" minlength="10" required>
+                <textarea placeholder="¿Qué paletas deseas pedir?" required></textarea>
+                <button class="btn" type="submit">Enviar pedido</button>
+            </form>
+    
+            <p class="info">
+                También atendemos pedidos por WhatsApp y eventos especiales.
+            </p>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2025 Paletería DulceFrío</p>
+    </footer>
+
+</body>
+</html>

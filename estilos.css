@@ -1,0 +1,277 @@
+/* ==========================================================
+   Proyecto: Paletería DulceFrío
+   Autor: Edgar Felipe Cabañas Gutiérrez
+   Versión: 2.1
+   Fecha: 15 / 12 / 2025
+   ========================================================== */
+
+/* ------------------- VARIABLES DE COLOR ------------------- */
+:root {
+    --bg-dark: #0a0a0f;
+    --card-dark: #15151c;
+    --text-light: #ffffff;
+
+    /* Colores neón */
+    --neon-pink: #ff4fce;
+    --neon-blue: #00eaff;
+    --neon-green: #39ff14;
+    --neon-yellow: #f5ff00;
+}
+
+/* ------------------- ESTILOS GENERALES ------------------- */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background: var(--bg-dark);
+    color: var(--text-light);
+}
+
+.section {
+    min-height: 100vh;
+    padding: 90px 20px 70px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+section {
+    scroll-margin-top: 90px;
+}
+
+h1, h2, h3 {
+    text-shadow: 0 0 8px var(--neon-blue);
+}
+
+/* ------------------- NAVBAR ------------------- */
+header {
+    background: rgba(10,10,15,0.7);
+    backdrop-filter: blur(6px);
+    border-bottom: 2px solid var(--neon-blue);
+    box-shadow: 0 0 15px var(--neon-blue);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 25px;
+}
+
+nav .logo {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: var(--neon-pink);
+    text-shadow: 0 0 10px var(--neon-pink);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    padding: 0;
+    margin: 0;
+}
+
+nav a {
+    color: var(--neon-blue);
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: var(--neon-pink);
+    text-shadow: 0 0 10px var(--neon-pink);
+}
+
+/* ------------------- INICIO ------------------- */
+.home {
+    text-align: center;
+    background: url('fondo1.jpg') center / cover no-repeat;
+}
+
+.home h2 {
+    font-size: 2.3rem;
+    text-shadow: 0 0 15px var(--neon-pink);
+}
+
+.home p {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}
+
+/* ------------------- BOTONES ------------------- */
+.btn {
+    align-self: center;
+    background: transparent;
+    border: 2px solid var(--neon-pink);
+    padding: 12px 20px;
+    color: var(--neon-pink);
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 10px;
+    transition: 0.3s;
+    text-shadow: 0 0 8px var(--neon-pink);
+}
+
+.btn:hover {
+    background: var(--neon-pink);
+    color: var(--bg-dark);
+    box-shadow: 0 0 20px var(--neon-pink);
+}
+
+/* ------------------- MENÚ ------------------- */
+.menu h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    text-shadow: 0 0 12px var(--neon-blue);
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+    padding: 10px;
+}
+
+/* ------------------- ITEMS ------------------- */
+.item {
+    background: var(--card-dark);
+    border: 2px solid var(--neon-green);
+    border-radius: 15px;
+    padding: 20px;
+    text-align: center;
+    transition: 0.3s;
+    box-shadow: 0 0 15px var(--neon-green);
+}
+
+.item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 25px var(--neon-green);
+}
+
+.item img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+/* ------------------- NOSOTROS ------------------- */
+.about {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /*background: rgba(255,255,255,0.05);
+    border-radius: 15px;
+    border: 1px solid var(--neon-blue);
+    box-shadow: 0 0 20px var(--neon-blue);
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;*/
+}
+
+.about .box {
+    max-width: 650px;
+    background: rgba(255,255,255,0.05);
+    border-radius: 15px;
+    border: 1px solid var(--neon-blue);
+    box-shadow: 0 0 20px var(--neon-blue);
+    padding: 40px 25px;
+    text-align: center;
+}
+
+.about .box p {
+    line-height: 1.6;
+}
+/*.about h2,
+.about p {
+    max-width: 600px;
+    text-align: center;
+}
+
+.about p {
+    line-height: 1.6;
+}*/
+
+/* ------------------- CONTACTO ------------------- */
+.contact h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 550px; /* antes 450 */
+    width: 100%;
+    margin: 0 auto;
+    /*display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 450px;
+    margin: 0 auto;*/
+}
+.contact .box {
+    max-width: 650px;
+    margin: 0 auto;
+    padding: 40px 25px;
+    border-radius: 15px;
+    border: 1px solid var(--neon-yellow);
+    box-shadow: 0 0 20px var(--neon-yellow);
+    background: rgba(255,255,255,0.04);
+}
+.form input,
+.form textarea {
+    padding: 12px;
+    border-radius: 10px;
+    border: 2px solid var(--neon-yellow);
+    background: var(--card-dark);
+    color: var(--text-light);
+    resize: none;
+    box-shadow: 0 0 10px var(--neon-yellow);
+}
+
+.form input::placeholder,
+.form textarea::placeholder {
+    color: #cccccc;
+}
+
+.info {
+    margin-top: 20px;
+    text-align: center;
+    opacity: 0.8;
+}
+
+/* ------------------- FOOTER ------------------- */
+footer {
+    text-align: center;
+    padding: 20px;
+    border-top: 2px solid var(--neon-blue);
+    box-shadow: 0 0 15px var(--neon-blue);
+}
+
+/* ------------------- RESPONSIVO ------------------- */
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .section {
+        min-height: auto;
+        padding: 80px 15px 60px;
+    }
+    .menu-grid {
+        grid-template-columns: 1fr;
+    }
+}
